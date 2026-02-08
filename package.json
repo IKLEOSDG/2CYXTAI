@@ -1,0 +1,14 @@
+﻿{
+  "name": "acg-retouch-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "All-round ACG retouch AI web prototype with DeepSeek API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  }
+}

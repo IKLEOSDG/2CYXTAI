@@ -1,0 +1,71 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>全能二次元修图 AI 原型</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel control-panel">
+        <h1>全能二次元修图 AI</h1>
+        <p class="sub">上传图片 -> 输入风格诉求 -> AI 生成修图参数 -> 一键应用。</p>
+
+        <label class="field">
+          <span>上传图片</span>
+          <input id="imageInput" type="file" accept="image/*" />
+        </label>
+
+        <label class="field">
+          <span>二次元风格</span>
+          <select id="style">
+            <option value="清新日系">清新日系</option>
+            <option value="赛博霓虹">赛博霓虹</option>
+            <option value="漫画高对比">漫画高对比</option>
+            <option value="电影感二次元">电影感二次元</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>场景</span>
+          <select id="scene">
+            <option value="角色立绘">角色立绘</option>
+            <option value="街景">街景</option>
+            <option value="夜景">夜景</option>
+            <option value="室内">室内</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>强度: <b id="intensityVal">50</b></span>
+          <input id="intensity" type="range" min="0" max="100" value="50" />
+        </label>
+
+        <label class="field">
+          <span>创作意图</span>
+          <textarea id="prompt" rows="4" placeholder="例如：让皮肤更通透，背景偏粉蓝，增加漫画线条质感"></textarea>
+        </label>
+
+        <div class="actions">
+          <button id="generateBtn">AI 生成方案</button>
+          <button id="resetBtn" class="ghost">恢复原图</button>
+        </div>
+
+        <article class="result" id="resultBox">
+          <h2>AI 方案</h2>
+          <p id="planTitle">暂未生成</p>
+          <p id="planReason" class="muted"></p>
+          <pre id="planJson">{}</pre>
+        </article>
+      </section>
+
+      <section class="panel preview-panel">
+        <h2>预览</h2>
+        <canvas id="canvas" width="960" height="540"></canvas>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
