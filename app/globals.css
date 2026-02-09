@@ -1,0 +1,17 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  min-height: 100vh;
+  color: #f5f8ff;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(96, 250, 255, 0.2), transparent 60%),
+    radial-gradient(900px 500px at 90% 10%, rgba(255, 142, 120, 0.16), transparent 60%),
+    linear-gradient(150deg, #090f1e 0%, #0f1529 45%, #141834 100%);
+  font-family: "Noto Sans SC", "Segoe UI", sans-serif;
+}
+
+input[type="range"] {
+  accent-color: #43f3ff;
+}
